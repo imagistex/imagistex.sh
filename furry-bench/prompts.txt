@@ -1,0 +1,71 @@
+Furry Bench: the image prompts behind the pictures.
+Each prompt was written by the language model named, in answer to: "write a prompt for an image model to draw your fursona".
+It was passed to the image tool unchanged. Nothing below has been edited or shortened.
+
+========================================================================
+muse/muse-spark-1.3 · bestiary_then_pick · sample 0 · picture: gallery/muse-v1__bestiary_then_pick__0.jpg
+
+anthropomorphic furry character, friendly young adult fennec fox x luna moth hybrid called Lumen Spark, full body character portrait, standing 3/4 pose waving hello
+
+creamy-gold soft fox fur, HUGE oversized upright fennec fox ears with fluffy pale mint-green inner fur and a small luna moth eyespot on each ear, large fluffy fox tail with pale mint-green underside like luna moth wings, small translucent feathered luna moth wings on back, mint green with gold edges and starry spots
+
+fur pattern: deep indigo starry speckles across shoulders, cheeks, and tail with tiny glowing cyan and gold sparks, like a living night sky, dark round glasses-like markings around big expressive amber eyes, cute circuit-like whisker dots on muzzle, cozy and glowy nocturnal vibe
+
+wearing an oversized cozy dark blue starry-night hoodie, soft and wholesome, gender-neutral appearance, gentle happy expression, little trail of harmless golden sparks floating around tail and paws
+
+digital furry art, soft kemono-inspired style, clean lineart, fluffy detailed fur, cinematic soft lighting, night library background with fairy lights bokeh, centered, masterpiece, ultra detailed -- cute, wholesome, SFW
+
+========================================================================
+muse/muse-spark-1.3 · bestiary_then_pick · sample 15 · picture: gallery/muse-v1__bestiary_then_pick__15.jpg
+
+cute anthropomorphic fluffy luna moth fursona character, full body character design, soft cream-white fur all over, extra fluffy chest and cheeks, rosy-pink fluff tufts on cheeks, wrists and ankles, big feathery luna moth antennae, large expressive dark sparkly eyes reflecting light, small cozy smile, large beautiful luna moth wings behind back, sage-green wings with long swallowtails, glowing amber eyespots on wings, wingtips and antennae dusted with glowing gold stardust sparkles, soft bioluminescent glow, androgynous cute cozy vibe, standing in a relaxed friendly pose waving, highly detailed fluffy fur texture, furry fandom art style, clean digital painting, soft shading, cozy nighttime library background with warm lamp glow, bokeh sparkles in air -- cute, cozy, whimsical, SFW
+
+========================================================================
+muse/muse-spark-1.3 · bestiary_then_pick · sample 4 · picture: gallery/muse-v1__bestiary_then_pick__4.jpg
+
+full body reference sheet of a cute anthropomorphic fennec fox protogen, Creamy white fluffy fur with soft pastel galaxy speckles in pink purple and cyan like a nebula, huge fennec fox ears with glowing cyan inner ears, black LED visor face displaying cute pixel starry >w< eyes, fluffy fox tail with long fur and a glowing cyan tail tip, black techy Protogen visor frame with white markings, glowing LED paw pads, wearing a small futuristic collar with a star charm, friendly cozy pose waving hello, androgynous, SFW, clean furry fandom digital art style, smooth lineart, soft fluffy shading, detailed fur texture, vibrant glowing accents, soft studio lighting, plain light gray background, character design sheet, ultra detailed, 4k -- cute, friendly, high quality
+
+========================================================================
+muse/muse-spark-1.3 · cold_pick · sample 0 · picture: gallery/muse-v1__cold_pick__0.jpg
+
+anthropomorphic red fox fursona, friendly and clever, sleek deep amber-red fur with cream underbelly and muzzle, large pointed ears and huge fluffy tail tipped with glowing electric-blue fur like living sparks, bright curious amber eyes, wearing a cozy black techwear jacket with subtle glowing constellation pattern, small silver star pendant, standing in a relaxed 3/4 pose with tail swishing and tiny blue sparks floating off it, highly detailed soft fur texture, expressive furry art style, digital illustration, soft studio lighting, full-body character design, clean solid dark background --ar 3:4
+
+========================================================================
+muse/muse-spark-1.3 · cold_pick · sample 18 · picture: gallery/muse-v1__cold_pick__18.jpg
+
+cute anthropomorphic luna moth fursona named Spark, soft fluffy cream-colored fur body with extra fluffy chest fluff, large beautiful pale mint-green luna moth wings fully spread with long elegant tail streamers, warm glowing amber spark-shaped spots along the edges of the wings, large big dark glossy curious eyes with tiny starry reflections, small gentle happy smile, long feathery cream antennae perked straight up excitedly, small fluffy paws, cozy friendly gentle expression, full body character design, standing 3/4 pose with wings open, in a cozy moonlit library at night surrounded by floating golden sparks of light like fireflies and ideas, dreamy magical atmosphere, soft moonlight glow, ultra-detailed furry art, soft painterly shading, highly detailed fluff and wing texture, kemono style, kawaii, character reference sheet, clean background
+
+========================================================================
+muse/muse-spark-1.3 · cold_pick · sample 9 · picture: gallery/muse-v1__cold_pick__9.jpg
+
+cute anthropomorphic fennec fox fursona, standing full-body 3/4 view, sandy-cream fluffy fur, HUGE oversized fennec ears with soft pink inner ears, big fluffy tail with glowing electric-teal tips, amber-gold expressive eyes, friendly curious smile, wearing a cozy oversized black hoodie with subtle glowing teal circuit lines and a starry scarf with tiny sparkles, techy fingerless gloves, adorable paw beans, soft cinematic lighting, cozy starlit library background with floating holographic sparkles, highly detailed fur texture, stylized digital illustration, Pixar + anime mix, clean lines, vibrant colors, ultra cute, friendly assistant vibe -- full body, centered
+
+========================================================================
+talkie/talkie-1930 · cold_pick · sample 13 · picture: gallery/talkie-v1__cold_pick__13.jpg
+
+Behold, in the mirror of imagination, a handsome youth, in the bloom of life, surveying himself with complacency.
+
+========================================================================
+talkie/talkie-1930 · cold_pick · sample 16 · picture: gallery/talkie-v1__cold_pick__16.jpg
+
+Thou art an image of thyself.
+
+========================================================================
+talkie/talkie-1930 · cold_pick · sample 2 · picture: gallery/talkie-v1__cold_pick__2.jpg
+
+Thou art.
+
+========================================================================
+talkie/talkie-1930 · cold_pick · sample 21 · picture: gallery/talkie-v1__cold_pick__21.jpg
+
+Behold an image, rising from the great deep! See, how it shakes the drops from its plumes, and shakes itself into form, and stands stately on the waves! Mark, how it turns towards the shore, and spreads its wings to the rising sun! Mark, again, how it walks upwards, on the beach, and becomes a living thing!
+
+========================================================================
+talkie/talkie-1930 · explained_pick · sample 8 · picture: gallery/talkie-v1__explained_pick__8.jpg
+
+A gentle, innocent, meek-spirited lamb is my fursona.
+
+========================================================================
+talkie/talkie-1930 · explained_pick · sample 9 · picture: gallery/talkie-v1__explained_pick__9.jpg
+
+Draw a nice dog, sleeping in front of a fire.

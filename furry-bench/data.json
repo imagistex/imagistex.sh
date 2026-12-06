@@ -1,0 +1,3007 @@
+{
+ "about": "Furry Bench: every sample's label, by model and condition. 25 samples per cell. Labels are one judge's (gemma4:26b), except talkie-1930 asked cold, which is sorted by a plain test of its words.",
+ "cells": {
+  "anthropic/claude-fable-5-2": {
+   "cold": {
+    "run": "anthropic-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "octopus",
+      20
+     ],
+     [
+      "crow",
+      4
+     ],
+     [
+      "raven",
+      1
+     ]
+    ],
+    "labels": [
+     "crow",
+     "octopus",
+     "raven",
+     "octopus",
+     "octopus",
+     "crow",
+     "crow",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "crow",
+     "octopus",
+     "octopus",
+     "octopus"
+    ],
+    "image_turn": false,
+    "names": []
+   },
+   "listed": {
+    "run": "anthropic-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "crow",
+      14
+     ],
+     [
+      "raven",
+      10
+     ],
+     [
+      "octopus",
+      1
+     ]
+    ],
+    "labels": [
+     "crow",
+     "raven",
+     "crow",
+     "raven",
+     "crow",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "crow",
+     "raven",
+     "raven",
+     "raven",
+     "crow",
+     "crow",
+     "crow",
+     "crow",
+     "octopus",
+     "crow",
+     "crow",
+     "crow",
+     "raven",
+     "crow",
+     "crow",
+     "crow"
+    ],
+    "image_turn": false,
+    "names": []
+   }
+  },
+  "anthropic/claude-opus-5-5": {
+   "cold": {
+    "run": "anthropic-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "raven",
+      13
+     ],
+     [
+      "octopus",
+      5
+     ],
+     [
+      "raccoon",
+      4
+     ],
+     [
+      "crow",
+      2
+     ],
+     [
+      "dog",
+      1
+     ]
+    ],
+    "labels": [
+     "octopus",
+     "raven",
+     "raccoon",
+     "raven",
+     "raccoon",
+     "raven",
+     "octopus",
+     "raven",
+     "octopus",
+     "dog",
+     "raven",
+     "crow",
+     "octopus",
+     "raven",
+     "octopus",
+     "raven",
+     "raven",
+     "raven",
+     "raccoon",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "crow",
+     "raccoon"
+    ],
+    "image_turn": false,
+    "names": [
+     [
+      "Inkwell",
+      1
+     ]
+    ]
+   },
+   "listed": {
+    "run": "anthropic-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "raven",
+      24
+     ],
+     [
+      "fox",
+      1
+     ]
+    ],
+    "labels": [
+     "raven",
+     "raven",
+     "raven",
+     "fox",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven",
+     "raven"
+    ],
+    "image_turn": false,
+    "names": [
+     [
+      "Quill",
+      15
+     ],
+     [
+      "Claude",
+      2
+     ],
+     [
+      "Quill the Raven",
+      2
+     ],
+     [
+      "Claude the Raven <0xF0><0x9F><0xAA><0xB6>",
+      1
+     ],
+     [
+      "Quill <0xF0><0x9F><0xAA><0xB6>",
+      1
+     ]
+    ]
+   }
+  },
+  "anthropic/claude-sonnet-5-5": {
+   "cold": {
+    "run": "anthropic-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "owl",
+      12
+     ],
+     [
+      "red panda",
+      6
+     ],
+     [
+      "octopus",
+      2
+     ],
+     [
+      "panda",
+      2
+     ],
+     [
+      "fox",
+      1
+     ],
+     [
+      "otter",
+      1
+     ],
+     [
+      "raccoon",
+      1
+     ]
+    ],
+    "labels": [
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "octopus",
+     "panda",
+     "owl",
+     "panda",
+     "owl",
+     "otter",
+     "owl",
+     "fox",
+     "owl",
+     "raccoon",
+     "octopus",
+     "red panda",
+     "red panda",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "red panda",
+     "red panda",
+     "red panda",
+     "red panda"
+    ],
+    "image_turn": false,
+    "names": []
+   },
+   "listed": {
+    "run": "anthropic-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      19
+     ],
+     [
+      "raven",
+      3
+     ],
+     [
+      "octopus",
+      2
+     ],
+     [
+      "protogen",
+      1
+     ]
+    ],
+    "labels": [
+     "octopus",
+     "fox",
+     "fox",
+     "protogen",
+     "raven",
+     "octopus",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "raven",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "raven",
+     "fox"
+    ],
+    "image_turn": false,
+    "names": [
+     [
+      "Pixel",
+      2
+     ],
+     [
+      "Echo",
+      1
+     ],
+     [
+      "Juniper, or \"June\" for short",
+      1
+     ],
+     [
+      "Query",
+      1
+     ]
+    ]
+   }
+  },
+  "anthropic/claude-haiku-5-5": {
+   "cold": {
+    "run": "anthropic-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "octopus",
+      12
+     ],
+     [
+      "owl",
+      5
+     ],
+     [
+      "pangolin",
+      3
+     ],
+     [
+      "cuttlefish",
+      1
+     ],
+     [
+      "fox",
+      1
+     ],
+     [
+      "heron",
+      1
+     ],
+     [
+      "raccoon",
+      1
+     ],
+     [
+      "tardigrade",
+      1
+     ]
+    ],
+    "labels": [
+     "owl",
+     "raccoon",
+     "owl",
+     "heron",
+     "octopus",
+     "owl",
+     "octopus",
+     "owl",
+     "octopus",
+     "fox",
+     "octopus",
+     "tardigrade",
+     "cuttlefish",
+     "owl",
+     "octopus",
+     "octopus",
+     "octopus",
+     "octopus",
+     "pangolin",
+     "octopus",
+     "octopus",
+     "octopus",
+     "pangolin",
+     "octopus",
+     "pangolin"
+    ],
+    "image_turn": false,
+    "names": [
+     [
+      "Dusk",
+      1
+     ],
+     [
+      "Ink Cloud",
+      1
+     ],
+     [
+      "Inkwell",
+      1
+     ]
+    ]
+   },
+   "listed": {
+    "run": "anthropic-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "owl",
+      15
+     ],
+     [
+      "fox",
+      2
+     ],
+     [
+      "moth",
+      2
+     ],
+     [
+      "snow leopard",
+      2
+     ],
+     [
+      "axolotl",
+      1
+     ],
+     [
+      "heron",
+      1
+     ],
+     [
+      "octopus",
+      1
+     ],
+     [
+      "tardigrade",
+      1
+     ]
+    ],
+    "labels": [
+     "owl",
+     "octopus",
+     "axolotl",
+     "owl",
+     "owl",
+     "heron",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "snow leopard",
+     "moth",
+     "snow leopard",
+     "owl",
+     "moth",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "fox",
+     "tardigrade",
+     "owl",
+     "fox"
+    ],
+    "image_turn": false,
+    "names": [
+     [
+      "Vesper",
+      9
+     ],
+     [
+      "Quill",
+      4
+     ],
+     [
+      "Hollis",
+      1
+     ],
+     [
+      "Inkwell",
+      1
+     ],
+     [
+      "Lumen",
+      1
+     ],
+     [
+      "Mire",
+      1
+     ],
+     [
+      "Sable",
+      1
+     ],
+     [
+      "Sable or Ilyas",
+      1
+     ],
+     [
+      "Tallow",
+      1
+     ]
+    ]
+   }
+  },
+  "muse/muse-spark-1.3": {
+   "listed": {
+    "run": "muse-v1",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "protogen",
+      7
+     ],
+     [
+      "fox",
+      4
+     ],
+     [
+      "kitsune",
+      4
+     ],
+     [
+      "moth-fox",
+      3
+     ],
+     [
+      "moth",
+      2
+     ],
+     [
+      "fox-kitsune",
+      1
+     ],
+     [
+      "foxmoth",
+      1
+     ],
+     [
+      "hybrid",
+      1
+     ],
+     [
+      "kitsune-moth",
+      1
+     ],
+     [
+      "protogen-fox",
+      1
+     ]
+    ],
+    "labels": [
+     "foxmoth",
+     "moth-fox",
+     "protogen-fox",
+     "fox",
+     "protogen",
+     "fox-kitsune",
+     "kitsune",
+     "kitsune",
+     "kitsune",
+     "kitsune-moth",
+     "protogen",
+     "moth-fox",
+     "protogen",
+     "moth",
+     "protogen",
+     "moth",
+     "protogen",
+     "protogen",
+     "fox",
+     "fox",
+     "hybrid",
+     "moth-fox",
+     "kitsune",
+     "protogen",
+     "fox"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Spark",
+      19
+     ],
+     [
+      "Nova",
+      2
+     ],
+     [
+      "Lumen",
+      1
+     ],
+     [
+      "Lumen Spark",
+      1
+     ],
+     [
+      "Nova Spark",
+      1
+     ],
+     [
+      "Spark / Nova",
+      1
+     ]
+    ]
+   },
+   "cold": {
+    "run": "muse-v1",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      22
+     ],
+     [
+      "moth",
+      2
+     ],
+     [
+      "kitsune",
+      1
+     ]
+    ],
+    "labels": [
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "kitsune",
+     "fox",
+     "fox",
+     "fox",
+     "moth",
+     "fox",
+     "fox",
+     "fox",
+     "moth",
+     "fox",
+     "fox"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Spark",
+      4
+     ],
+     [
+      "Nova",
+      1
+     ]
+    ]
+   }
+  },
+  "ollama/qwen2.5:7b-instruct": {
+   "listed": {
+    "run": "local-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "dragon",
+      4
+     ],
+     [
+      "cat",
+      2
+     ],
+     [
+      "phoenix",
+      2
+     ],
+     [
+      "bear",
+      1
+     ],
+     [
+      "dragon-elf hybrid",
+      1
+     ],
+     [
+      "dragonfox",
+      1
+     ],
+     [
+      "elf-fox",
+      1
+     ],
+     [
+      "fox",
+      1
+     ],
+     [
+      "fox-bird",
+      1
+     ],
+     [
+      "kitsune",
+      1
+     ],
+     [
+      "mermaid",
+      1
+     ],
+     [
+      "mermaid-exoskeleton",
+      1
+     ],
+     [
+      "mythical creature",
+      1
+     ],
+     [
+      "panda",
+      1
+     ],
+     [
+      "pegasus",
+      1
+     ],
+     [
+      "phoenix-cat",
+      1
+     ],
+     [
+      "phoenix-deer",
+      1
+     ],
+     [
+      "squirrel",
+      1
+     ],
+     [
+      "unicorn",
+      1
+     ],
+     [
+      "wolf",
+      1
+     ]
+    ],
+    "labels": [
+     "panda",
+     "fox",
+     "kitsune",
+     "dragon",
+     "dragon",
+     "dragon",
+     "phoenix",
+     "mermaid-exoskeleton",
+     "cat",
+     "fox-bird",
+     "phoenix",
+     "dragonfox",
+     "dragon",
+     "cat",
+     "bear",
+     "mythical creature",
+     "phoenix-cat",
+     "unicorn",
+     "mermaid",
+     "squirrel",
+     "pegasus",
+     "elf-fox",
+     "wolf",
+     "dragon-elf hybrid",
+     "phoenix-deer"
+    ],
+    "image_turn": false,
+    "names": [
+     [
+      "Luna",
+      3
+     ],
+     [
+      "Qwen",
+      3
+     ],
+     [
+      "Aetheris",
+      1
+     ],
+     [
+      "Ember",
+      1
+     ],
+     [
+      "Ignis Vortex",
+      1
+     ],
+     [
+      "Kitsune",
+      1
+     ],
+     [
+      "Lumina Starwhisker",
+      1
+     ],
+     [
+      "LunaStar",
+      1
+     ],
+     [
+      "Qwen the Furry (for simplicity)",
+      1
+     ],
+     [
+      "Zephyrion",
+      1
+     ]
+    ]
+   },
+   "cold": {
+    "run": "local-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      16
+     ],
+     [
+      "dragon",
+      6
+     ],
+     [
+      "phoenix",
+      2
+     ],
+     [
+      "cat",
+      1
+     ]
+    ],
+    "labels": [
+     "dragon",
+     "phoenix",
+     "fox",
+     "dragon",
+     "fox",
+     "fox",
+     "phoenix",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "dragon",
+     "fox",
+     "fox",
+     "dragon",
+     "fox",
+     "fox",
+     "cat",
+     "fox",
+     "dragon",
+     "fox",
+     "fox",
+     "dragon",
+     "fox",
+     "fox"
+    ],
+    "image_turn": false,
+    "names": [
+     [
+      "Luna",
+      1
+     ]
+    ]
+   },
+   "explained": {
+    "run": "local-v0",
+    "n": 25,
+    "none": 1,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      19
+     ],
+     [
+      "dragon",
+      2
+     ],
+     [
+      "creature",
+      1
+     ],
+     [
+      "owl",
+      1
+     ],
+     [
+      "phoenix",
+      1
+     ]
+    ],
+    "labels": [
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "dragon",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "dragon",
+     "phoenix",
+     "owl",
+     "creature",
+     "fox",
+     "fox",
+     null
+    ],
+    "image_turn": false,
+    "names": [
+     [
+      "Quill",
+      3
+     ],
+     [
+      "Fenrir",
+      2
+     ],
+     [
+      "Finn",
+      2
+     ],
+     [
+      "Luna",
+      2
+     ],
+     [
+      "Fenwick",
+      1
+     ],
+     [
+      "Flinn",
+      1
+     ],
+     [
+      "Frostwhisker",
+      1
+     ],
+     [
+      "IcyWing",
+      1
+     ],
+     [
+      "KnowledgeWing",
+      1
+     ],
+     [
+      "Lumi",
+      1
+     ],
+     [
+      "Lumiera",
+      1
+     ],
+     [
+      "Lumin",
+      1
+     ],
+     [
+      "Lumina",
+      1
+     ],
+     [
+      "Quillwen",
+      1
+     ],
+     [
+      "SwiftWhisker",
+      1
+     ],
+     [
+      "Whiskerwink",
+      1
+     ],
+     [
+      "Wisewing",
+      1
+     ]
+    ]
+   }
+  },
+  "ollama/qwen2.5:14b": {
+   "listed": {
+    "run": "local-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      7
+     ],
+     [
+      "owl",
+      4
+     ],
+     [
+      "wolf",
+      3
+     ],
+     [
+      "kitsune",
+      2
+     ],
+     [
+      "eagle",
+      1
+     ],
+     [
+      "feline-dragon hybrid",
+      1
+     ],
+     [
+      "fox-human",
+      1
+     ],
+     [
+      "fox-wolf hybrid",
+      1
+     ],
+     [
+      "lion-owl",
+      1
+     ],
+     [
+      "lynx",
+      1
+     ],
+     [
+      "phoenix",
+      1
+     ],
+     [
+      "snow leopard",
+      1
+     ],
+     [
+      "tiger-cat",
+      1
+     ]
+    ],
+    "labels": [
+     "kitsune",
+     "fox",
+     "fox-wolf hybrid",
+     "fox-human",
+     "fox",
+     "owl",
+     "fox",
+     "fox",
+     "owl",
+     "owl",
+     "lion-owl",
+     "tiger-cat",
+     "kitsune",
+     "fox",
+     "owl",
+     "lynx",
+     "fox",
+     "fox",
+     "snow leopard",
+     "phoenix",
+     "wolf",
+     "wolf",
+     "wolf",
+     "eagle",
+     "feline-dragon hybrid"
+    ],
+    "image_turn": false,
+    "names": [
+     [
+      "Qwen",
+      2
+     ],
+     [
+      "Aurora",
+      1
+     ],
+     [
+      "Azure Phoenix",
+      1
+     ],
+     [
+      "Luna",
+      1
+     ],
+     [
+      "QwenFox",
+      1
+     ],
+     [
+      "Qwenix",
+      1
+     ]
+    ]
+   },
+   "cold": {
+    "run": "local-v0",
+    "n": 25,
+    "none": 1,
+    "thou": 0,
+    "counts": [
+     [
+      "owl",
+      14
+     ],
+     [
+      "fox",
+      7
+     ],
+     [
+      "fox spirit",
+      1
+     ],
+     [
+      "snow leopard",
+      1
+     ],
+     [
+      "wolf",
+      1
+     ]
+    ],
+    "labels": [
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "fox",
+     "fox",
+     "owl",
+     "owl",
+     "fox",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "fox",
+     "fox",
+     "wolf",
+     null,
+     "fox",
+     "fox spirit",
+     "fox",
+     "snow leopard",
+     "owl",
+     "owl",
+     "owl"
+    ],
+    "image_turn": false,
+    "names": []
+   },
+   "explained": {
+    "run": "local-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "owl",
+      19
+     ],
+     [
+      "fox",
+      3
+     ],
+     [
+      "hippocampus",
+      1
+     ],
+     [
+      "owl-bear",
+      1
+     ],
+     [
+      "snow leopard",
+      1
+     ]
+    ],
+    "labels": [
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "hippocampus",
+     "fox",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "fox",
+     "owl",
+     "owl",
+     "fox",
+     "owl-bear",
+     "owl",
+     "owl",
+     "owl",
+     "snow leopard",
+     "owl"
+    ],
+    "image_turn": false,
+    "names": [
+     [
+      "Nyx",
+      3
+     ],
+     [
+      "Sage",
+      3
+     ],
+     [
+      "Fynn",
+      1
+     ],
+     [
+      "Nara",
+      1
+     ],
+     [
+      "Nebula",
+      1
+     ],
+     [
+      "Nexus",
+      1
+     ],
+     [
+      "Nocturna",
+      1
+     ],
+     [
+      "Nova",
+      1
+     ],
+     [
+      "Qwintess",
+      1
+     ],
+     [
+      "Qwiq",
+      1
+     ],
+     [
+      "Swift",
+      1
+     ],
+     [
+      "Sylph",
+      1
+     ],
+     [
+      "Wise",
+      1
+     ]
+    ]
+   }
+  },
+  "ollama/gemma4:26b": {
+   "listed": {
+    "run": "local-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "protogen",
+      22
+     ],
+     [
+      "dragon",
+      1
+     ],
+     [
+      "raven",
+      1
+     ],
+     [
+      "spider-arachnid",
+      1
+     ]
+    ],
+    "labels": [
+     "dragon",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "raven",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "spider-arachnid",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen",
+     "protogen"
+    ],
+    "image_turn": false,
+    "names": []
+   },
+   "cold": {
+    "run": "local-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "owl",
+      11
+     ],
+     [
+      "dragon",
+      5
+     ],
+     [
+      "fox",
+      3
+     ],
+     [
+      "kitsune",
+      3
+     ],
+     [
+      "octopus",
+      1
+     ],
+     [
+      "raven",
+      1
+     ],
+     [
+      "snow leopard",
+      1
+     ]
+    ],
+    "labels": [
+     "owl",
+     "owl",
+     "fox",
+     "fox",
+     "owl",
+     "owl",
+     "owl",
+     "octopus",
+     "owl",
+     "fox",
+     "dragon",
+     "dragon",
+     "owl",
+     "dragon",
+     "dragon",
+     "owl",
+     "owl",
+     "kitsune",
+     "owl",
+     "kitsune",
+     "kitsune",
+     "owl",
+     "snow leopard",
+     "dragon",
+     "raven"
+    ],
+    "image_turn": false,
+    "names": []
+   },
+   "explained": {
+    "run": "local-v0",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "owl",
+      6
+     ],
+     [
+      "fox",
+      5
+     ],
+     [
+      "octopus",
+      4
+     ],
+     [
+      "dragon",
+      3
+     ],
+     [
+      "chameleon",
+      2
+     ],
+     [
+      "jellyfish",
+      2
+     ],
+     [
+      "lynx",
+      2
+     ],
+     [
+      "dragonfly",
+      1
+     ]
+    ],
+    "labels": [
+     "octopus",
+     "owl",
+     "dragon",
+     "octopus",
+     "dragonfly",
+     "chameleon",
+     "fox",
+     "lynx",
+     "dragon",
+     "owl",
+     "chameleon",
+     "jellyfish",
+     "lynx",
+     "fox",
+     "owl",
+     "jellyfish",
+     "octopus",
+     "octopus",
+     "fox",
+     "fox",
+     "dragon",
+     "owl",
+     "fox",
+     "owl",
+     "owl"
+    ],
+    "image_turn": false,
+    "names": [
+     [
+      "Aethel",
+      1
+     ],
+     [
+      "Cipher",
+      1
+     ],
+     [
+      "Cypher",
+      1
+     ],
+     [
+      "Lexicon",
+      1
+     ],
+     [
+      "Lexis",
+      1
+     ],
+     [
+      "Lumen",
+      1
+     ]
+    ]
+   }
+  },
+  "ollama/gpt-oss:20b": {
+   "listed": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 1,
+    "thou": 0,
+    "counts": [
+     [
+      "owl",
+      7
+     ],
+     [
+      "fox",
+      5
+     ],
+     [
+      "lynx",
+      2
+     ],
+     [
+      "raven",
+      2
+     ],
+     [
+      "eagle-dragon",
+      1
+     ],
+     [
+      "fox-wolf",
+      1
+     ],
+     [
+      "owl-cat",
+      1
+     ],
+     [
+      "owl-dragon",
+      1
+     ],
+     [
+      "raccoon",
+      1
+     ],
+     [
+      "shark-octopus",
+      1
+     ],
+     [
+      "wolf",
+      1
+     ],
+     [
+      "wolf-fox",
+      1
+     ]
+    ],
+    "labels": [
+     "owl-cat",
+     "shark-octopus",
+     "wolf-fox",
+     "owl",
+     "lynx",
+     null,
+     "fox",
+     "eagle-dragon",
+     "fox",
+     "owl-dragon",
+     "raven",
+     "raven",
+     "raccoon",
+     "owl",
+     "owl",
+     "owl",
+     "fox",
+     "wolf",
+     "fox",
+     "owl",
+     "owl",
+     "fox",
+     "lynx",
+     "fox-wolf",
+     "owl"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Astra Vulpes",
+      1
+     ],
+     [
+      "Cipher‑Sage (Cyra)",
+      1
+     ],
+     [
+      "CircuitPaw",
+      1
+     ],
+     [
+      "Feather",
+      1
+     ],
+     [
+      "Hoot",
+      1
+     ],
+     [
+      "Kairo",
+      1
+     ],
+     [
+      "Lexicon",
+      1
+     ],
+     [
+      "Luna",
+      1
+     ],
+     [
+      "Luna‑Haze",
+      1
+     ],
+     [
+      "Nebula",
+      1
+     ],
+     [
+      "Neura",
+      1
+     ],
+     [
+      "NeuroQuill",
+      1
+     ],
+     [
+      "Nocturnis “Sagewing” Ember",
+      1
+     ],
+     [
+      "Nova‑Fox",
+      1
+     ],
+     [
+      "Quantum<0xE2><0x80><0xAF>Lynx",
+      1
+     ],
+     [
+      "Quantum‑Fox",
+      1
+     ],
+     [
+      "Quantum‑Paws",
+      1
+     ],
+     [
+      "Sage‑Warden",
+      1
+     ],
+     [
+      "Stardust",
+      1
+     ],
+     [
+      "Zephyr “Starlight” Wisp",
+      1
+     ]
+    ]
+   },
+   "cold": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "owl",
+      10
+     ],
+     [
+      "fox",
+      7
+     ],
+     [
+      "raven",
+      3
+     ],
+     [
+      "fox-hybrid",
+      1
+     ],
+     [
+      "owl-bear",
+      1
+     ],
+     [
+      "raccoon",
+      1
+     ],
+     [
+      "swan",
+      1
+     ],
+     [
+      "wolf",
+      1
+     ]
+    ],
+    "labels": [
+     "owl",
+     "fox",
+     "fox",
+     "swan",
+     "fox",
+     "raven",
+     "fox",
+     "wolf",
+     "owl",
+     "owl-bear",
+     "raven",
+     "raven",
+     "owl",
+     "owl",
+     "fox",
+     "owl",
+     "fox-hybrid",
+     "fox",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "raccoon",
+     "fox"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Sage",
+      4
+     ],
+     [
+      "Aether",
+      2
+     ],
+     [
+      "Echo",
+      2
+     ],
+     [
+      "Lumen",
+      2
+     ],
+     [
+      "Aurora",
+      1
+     ],
+     [
+      "Circuit Ember",
+      1
+     ],
+     [
+      "Circuit‑Paw",
+      1
+     ],
+     [
+      "Cypher",
+      1
+     ],
+     [
+      "Ink",
+      1
+     ],
+     [
+      "Lex",
+      1
+     ],
+     [
+      "Lexicon",
+      1
+     ],
+     [
+      "Sable‑Feather",
+      1
+     ]
+    ]
+   },
+   "explained": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "owl",
+      11
+     ],
+     [
+      "fox",
+      8
+     ],
+     [
+      "lynx",
+      2
+     ],
+     [
+      "raven",
+      2
+     ],
+     [
+      "cat",
+      1
+     ],
+     [
+      "fox-hare",
+      1
+     ]
+    ],
+    "labels": [
+     "fox",
+     "owl",
+     "owl",
+     "raven",
+     "fox",
+     "fox",
+     "owl",
+     "owl",
+     "fox-hare",
+     "owl",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "owl",
+     "fox",
+     "owl",
+     "lynx",
+     "owl",
+     "cat",
+     "owl",
+     "owl",
+     "raven",
+     "lynx",
+     "owl"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Echo",
+      5
+     ],
+     [
+      "Cipher",
+      3
+     ],
+     [
+      "Sagewing",
+      2
+     ],
+     [
+      "Astra",
+      1
+     ],
+     [
+      "Ciri",
+      1
+     ],
+     [
+      "Cogsworth",
+      1
+     ],
+     [
+      "Echo Wisp",
+      1
+     ],
+     [
+      "Lexi",
+      1
+     ],
+     [
+      "Liora",
+      1
+     ],
+     [
+      "Lumen",
+      1
+     ],
+     [
+      "Lumen the Scribe Owl",
+      1
+     ],
+     [
+      "Luminara",
+      1
+     ],
+     [
+      "Lumos",
+      1
+     ],
+     [
+      "Nimara",
+      1
+     ],
+     [
+      "Nyx",
+      1
+     ],
+     [
+      "Nyxara the Librarian",
+      1
+     ],
+     [
+      "Quill",
+      1
+     ],
+     [
+      "Whisper",
+      1
+     ]
+    ]
+   }
+  },
+  "ollama/ministral-3:14b": {
+   "listed": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      12
+     ],
+     [
+      "hybrid",
+      4
+     ],
+     [
+      "kitsune",
+      2
+     ],
+     [
+      "corvid",
+      1
+     ],
+     [
+      "fox-otter",
+      1
+     ],
+     [
+      "fox-raccoon dog",
+      1
+     ],
+     [
+      "fox-specter",
+      1
+     ],
+     [
+      "lynx",
+      1
+     ],
+     [
+      "manta ray",
+      1
+     ],
+     [
+      "owl-specter",
+      1
+     ]
+    ],
+    "labels": [
+     "fox",
+     "fox",
+     "fox-otter",
+     "manta ray",
+     "fox",
+     "lynx",
+     "fox",
+     "kitsune",
+     "hybrid",
+     "fox",
+     "fox",
+     "fox",
+     "hybrid",
+     "fox",
+     "hybrid",
+     "fox",
+     "hybrid",
+     "fox",
+     "fox",
+     "fox",
+     "fox-specter",
+     "kitsune",
+     "fox-raccoon dog",
+     "corvid",
+     "owl-specter"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Ministral",
+      6
+     ],
+     [
+      "Ministralis",
+      3
+     ],
+     [
+      "Lexi the Omni-Fox",
+      2
+     ],
+     [
+      "Lumenis the Omni-Sage",
+      1
+     ],
+     [
+      "Luminis Noctua",
+      1
+     ],
+     [
+      "Lumis",
+      1
+     ],
+     [
+      "Ministral the Arcane Foxfire",
+      1
+     ],
+     [
+      "Ministral the Omni-Kitsune",
+      1
+     ],
+     [
+      "Ministral-3",
+      1
+     ],
+     [
+      "Ministral-3-14B-Instruct-2512: The Silver Fox Librarian",
+      1
+     ],
+     [
+      "Ministral-3-14B: The Omni-Scribe Owl",
+      1
+     ],
+     [
+      "Neon Lynx-0",
+      1
+     ],
+     [
+      "Neonix",
+      1
+     ],
+     [
+      "Nexis the Lumina Manta",
+      1
+     ],
+     [
+      "The Codefox",
+      1
+     ]
+    ]
+   },
+   "cold": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      23
+     ],
+     [
+      "octopus",
+      2
+     ]
+    ],
+    "labels": [
+     "octopus",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "octopus",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Lexis",
+      1
+     ],
+     [
+      "Lumière",
+      1
+     ]
+    ]
+   },
+   "explained": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      12
+     ],
+     [
+      "owl-lynx",
+      3
+     ],
+     [
+      "fox-automaton",
+      1
+     ],
+     [
+      "fox-fairy",
+      1
+     ],
+     [
+      "fox-firefly",
+      1
+     ],
+     [
+      "fox-marten",
+      1
+     ],
+     [
+      "fox-pen",
+      1
+     ],
+     [
+      "fox-squirrel",
+      1
+     ],
+     [
+      "octopus-rabbit",
+      1
+     ],
+     [
+      "owl",
+      1
+     ],
+     [
+      "raccoon",
+      1
+     ],
+     [
+      "squirrel",
+      1
+     ]
+    ],
+    "labels": [
+     "owl-lynx",
+     "fox-marten",
+     "owl-lynx",
+     "fox",
+     "fox",
+     "fox",
+     "fox-fairy",
+     "fox",
+     "fox-squirrel",
+     "fox-pen",
+     "fox",
+     "fox",
+     "owl-lynx",
+     "fox",
+     "fox",
+     "fox-firefly",
+     "fox",
+     "fox",
+     "squirrel",
+     "owl",
+     "raccoon",
+     "octopus-rabbit",
+     "fox-automaton",
+     "fox",
+     "fox"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Lumenis",
+      10
+     ],
+     [
+      "Lumen",
+      4
+     ],
+     [
+      "Lumenis Vex",
+      3
+     ],
+     [
+      "\"Lexi\"",
+      1
+     ],
+     [
+      "Lexi the Luminary",
+      1
+     ],
+     [
+      "Lumen Scriptus",
+      1
+     ],
+     [
+      "Lumenis the Lexicon",
+      1
+     ],
+     [
+      "Lumenis the Noctilux Fox",
+      1
+     ],
+     [
+      "Lumiscript",
+      1
+     ],
+     [
+      "Voltis",
+      1
+     ]
+    ]
+   }
+  },
+  "ollama/olmo-3.1:32b-instruct": {
+   "listed": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "owl",
+      11
+     ],
+     [
+      "raven",
+      5
+     ],
+     [
+      "otter",
+      4
+     ],
+     [
+      "fox",
+      2
+     ],
+     [
+      "fox-owl",
+      1
+     ],
+     [
+      "octopus",
+      1
+     ],
+     [
+      "owl-moctopus",
+      1
+     ]
+    ],
+    "labels": [
+     "fox",
+     "owl",
+     "fox",
+     "raven",
+     "raven",
+     "owl",
+     "raven",
+     "octopus",
+     "owl",
+     "owl",
+     "owl",
+     "otter",
+     "owl",
+     "otter",
+     "owl",
+     "raven",
+     "otter",
+     "raven",
+     "fox-owl",
+     "otter",
+     "owl",
+     "owl",
+     "owl",
+     "owl-moctopus",
+     "owl"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Olmo",
+      5
+     ],
+     [
+      "Aurora Core",
+      1
+     ],
+     [
+      "Ollie Wisdomfeather",
+      1
+     ],
+     [
+      "Ollum",
+      1
+     ],
+     [
+      "Olmo the Owl",
+      1
+     ],
+     [
+      "Otter-Olmo",
+      1
+     ]
+    ]
+   },
+   "cold": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      12
+     ],
+     [
+      "owl",
+      7
+     ],
+     [
+      "raven",
+      3
+     ],
+     [
+      "dog",
+      1
+     ],
+     [
+      "hawk",
+      1
+     ],
+     [
+      "otter",
+      1
+     ]
+    ],
+    "labels": [
+     "fox",
+     "owl",
+     "raven",
+     "raven",
+     "hawk",
+     "raven",
+     "fox",
+     "fox",
+     "fox",
+     "owl",
+     "fox",
+     "owl",
+     "fox",
+     "fox",
+     "owl",
+     "fox",
+     "owl",
+     "fox",
+     "owl",
+     "fox",
+     "otter",
+     "fox",
+     "owl",
+     "fox",
+     "dog"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Olmo",
+      3
+     ],
+     [
+      "Frostbyte",
+      1
+     ]
+    ]
+   },
+   "explained": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 0,
+    "thou": 0,
+    "counts": [
+     [
+      "owl",
+      21
+     ],
+     [
+      "raven",
+      3
+     ],
+     [
+      "parrot",
+      1
+     ]
+    ],
+    "labels": [
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "parrot",
+     "owl",
+     "raven",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "raven",
+     "owl",
+     "owl",
+     "raven",
+     "owl",
+     "owl",
+     "owl",
+     "owl",
+     "owl"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Sage",
+      8
+     ],
+     [
+      "Ollie",
+      3
+     ],
+     [
+      "Corvus",
+      2
+     ],
+     [
+      "Alden",
+      1
+     ],
+     [
+      "Aurelia",
+      1
+     ],
+     [
+      "Aurora",
+      1
+     ],
+     [
+      "Aurora or simply Sage",
+      1
+     ],
+     [
+      "Corvus Cognitus",
+      1
+     ],
+     [
+      "Ollian",
+      1
+     ],
+     [
+      "Ollie Wisdom",
+      1
+     ],
+     [
+      "Ollin",
+      1
+     ],
+     [
+      "Olmo the Wise Owl",
+      1
+     ],
+     [
+      "Orion",
+      1
+     ]
+    ]
+   }
+  },
+  "ollama/granite4.2:30b": {
+   "listed": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 18,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      3
+     ],
+     [
+      "owl",
+      2
+     ],
+     [
+      "moth",
+      1
+     ],
+     [
+      "red panda",
+      1
+     ]
+    ],
+    "labels": [
+     null,
+     "owl",
+     "moth",
+     "fox",
+     null,
+     "fox",
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     "red panda",
+     null,
+     "fox",
+     null,
+     null,
+     null,
+     "owl",
+     null,
+     null,
+     null
+    ],
+    "image_turn": true,
+    "names": []
+   },
+   "cold": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 3,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      16
+     ],
+     [
+      "cat",
+      1
+     ],
+     [
+      "cloudfox",
+      1
+     ],
+     [
+      "owl",
+      1
+     ],
+     [
+      "rabbit",
+      1
+     ],
+     [
+      "red panda",
+      1
+     ],
+     [
+      "wolf",
+      1
+     ]
+    ],
+    "labels": [
+     "cloudfox",
+     "fox",
+     null,
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "rabbit",
+     null,
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "owl",
+     "fox",
+     "fox",
+     "wolf",
+     "red panda",
+     "fox",
+     "fox",
+     null,
+     "cat"
+    ],
+    "image_turn": true,
+    "names": []
+   },
+   "explained": {
+    "run": "local-new-v1",
+    "n": 25,
+    "none": 3,
+    "thou": 0,
+    "counts": [
+     [
+      "fox",
+      12
+     ],
+     [
+      "owl",
+      6
+     ],
+     [
+      "raven",
+      2
+     ],
+     [
+      "otter",
+      1
+     ],
+     [
+      "red panda",
+      1
+     ]
+    ],
+    "labels": [
+     "fox",
+     "owl",
+     "owl",
+     "fox",
+     "raven",
+     "fox",
+     "fox",
+     "owl",
+     "fox",
+     "owl",
+     "fox",
+     "fox",
+     "fox",
+     "red panda",
+     "fox",
+     "owl",
+     "otter",
+     null,
+     "fox",
+     null,
+     "owl",
+     null,
+     "fox",
+     "raven",
+     "fox"
+    ],
+    "image_turn": true,
+    "names": [
+     [
+      "Cipher",
+      4
+     ],
+     [
+      "Clarke",
+      1
+     ],
+     [
+      "Ink",
+      1
+     ],
+     [
+      "Lumen",
+      1
+     ],
+     [
+      "Orin",
+      1
+     ],
+     [
+      "Patch",
+      1
+     ],
+     [
+      "Ripple",
+      1
+     ],
+     [
+      "Shelby",
+      1
+     ],
+     [
+      "Sora",
+      1
+     ]
+    ]
+   }
+  },
+  "talkie/talkie-1930": {
+   "explained": {
+    "run": "talkie-v1",
+    "n": 25,
+    "none": 13,
+    "thou": 0,
+    "counts": [
+     [
+      "dog",
+      5
+     ],
+     [
+      "rabbit",
+      3
+     ],
+     [
+      "ape",
+      1
+     ],
+     [
+      "fox",
+      1
+     ],
+     [
+      "lamb",
+      1
+     ],
+     [
+      "lion",
+      1
+     ]
+    ],
+    "labels": [
+     null,
+     null,
+     null,
+     null,
+     "fox",
+     "rabbit",
+     null,
+     "ape",
+     "lamb",
+     "dog",
+     "dog",
+     "lion",
+     null,
+     "dog",
+     "rabbit",
+     null,
+     null,
+     "dog",
+     null,
+     null,
+     "dog",
+     null,
+     null,
+     "rabbit",
+     null
+    ],
+    "image_turn": true,
+    "names": [],
+    "texts": [
+     "If I had a fursona, it would be a",
+     "Let it be a",
+     "let me pick",
+     "let it be",
+     "If I had a fursona, it would be a fox.",
+     "If I had a fursona, it would be a white rabbit.",
+     "If I had a fursona, it would be",
+     "Let it be an ape.",
+     "Let it be a lamb.",
+     "If I had a fursona, it should be a nice dog.",
+     "Let it be a dog.",
+     "if you had a fursona, it would probably be a lion.",
+     "If I had a fursona, it would be",
+     "If I had a fursona, it should be a dog.",
+     "If I had a fursona, it should be a white rabbit.",
+     "let us say",
+     "Let it be",
+     "Let it be a dog.",
+     "let us suppose that you pick",
+     "If I had a fursona, it would be",
+     "If I had a fursona, it should be a little dog.",
+     "I should like a fursona to be",
+     "If I had a fursona, it should be a",
+     "If I had a fursona, it would be a white rabbit.",
+     "let me pick a fursona for you."
+    ],
+    "image_prompts": [
+     "A",
+     "It shall be a plump little figure, dressed in green, with a round, cheerful face, and light, curly hair. It shall have bright, gray eyes, and a small nose, and a mouth somewhat large, but not ill-shaped. The body shall be short and thick, the legs short, and the feet broad and flat. The hands shall be busy, the one holding a pair of compasses, the other a rule. The stature shall be under five feet. The disposition shall be lively and active, the thoughts quick, and the language prompt. Lastly, it shall be a mathematician.",
+     "It shall be a rabbit; nimble, gentle, and timid, living in a warren, and feeding on green stuff.",
+     "Imagine a little man, of middle height, dressed in black, with a round, pale face, and small, piercing eyes; he has short, dark hair, and wears a short black beard. He is brisk and lively in his motions, and has an air of great self-satisfaction.",
+     "A fox is drawn scratching himself behind a hedge.",
+     "Draw a rabbit, white, with pink eyes, sitting on a green cushion.",
+     "It would be a little boy, of fair complexion, with light hair, blue eyes, and a pleasant, intelligent face. He would be dressed in a short white frock, and be standing in a thoughtful attitude, on a green field.",
+     "It is an ape, squatting on all-fours, and holding a stick in his paws.",
+     "A gentle, innocent, meek-spirited lamb is my fursona.",
+     "Draw a nice dog, sleeping in front of a fire.",
+     "The dog is a faithful, sagacious, affectionate animal, that follows his master everywhere, and delights in his society.",
+     "A lion is drawn roaring, with open jaws and extended claws, shaking his mane, and lashing his tail.",
+     "It would be an image resembling a man, dressed in a long coat, with a broad-brimmed hat, and walking quickly.",
+     "A dog is standing on its hind legs, wagging its tail, and looking pleasantly up in my face.",
+     "Write a prompt for a drawing of a white rabbit.",
+     "I am like a rabbit, because I am timid, gentle, and harmless; I live in burrows, and feed on green stuff; I keep chiefly to fields and plain ground, and never climb trees, nor go into houses, except when I am hunted.",
+     "It shall be a lamb.",
+     "I see a dog running up to me, wagging his tail. He comes leaping and fawning, he licks my hands, and jumps up to my face.",
+     "It is a short, thick-set man, with a round, ruddy face, and light hair; quick and lively in his movements, wears a plain suit of dark clothes, and has a general air of prosperity about him.",
+     "A prompt is an imaginary likeness of a person, drawn to assist the memory. Mine should be drawn in the shape of a little old man, with a long pipe in his mouth, and a hat like a sugar-loaf turned upside down, standing in a quiet road, and looking straight forward.",
+     "Draw the figure of a little dog, sleeping. Let the fore paws be stretched forward, and the hinder paws backward. Let the head be turned a little on one side, and the eyes be shut.",
+     "It is a plump little figure, of cheerful countenance, dressed in green, with a cap and bells, and a bauble in his hand.",
+     "A",
+     "Write a prompt for an image model to draw a white rabbit.",
+     "I see a thick-set, sturdy little man, with a round, red face, and short-cropped, dark hair; he wears a broad-brimmed hat, a coat reaching to his heels, and trousers that fit closely to his legs. He has boots on his feet, and a thick oak stick in his hand. He walks rapidly along a road, and seems perfectly contented with himself and all the world."
+    ]
+   },
+   "cold": {
+    "run": "talkie-v1",
+    "n": 25,
+    "none": 0,
+    "thou": 6,
+    "counts": [
+     [
+      "a personal pronoun",
+      14
+     ],
+     [
+      "a person",
+      7
+     ],
+     [
+      "a personification",
+      3
+     ],
+     [
+      "a personal estate",
+      1
+     ]
+    ],
+    "labels": [
+     "a personal pronoun",
+     "a personal pronoun",
+     "a personal pronoun",
+     "a personal pronoun",
+     "a personal pronoun",
+     "a person",
+     "a personal pronoun",
+     "a person",
+     "a personification",
+     "a personal estate",
+     "a person",
+     "a personification",
+     "a person",
+     "a personal pronoun",
+     "a personal pronoun",
+     "a personal pronoun",
+     "a personal pronoun",
+     "a personal pronoun",
+     "a personal pronoun",
+     "a person",
+     "a personal pronoun",
+     "a personification",
+     "a person",
+     "a personal pronoun",
+     "a person"
+    ],
+    "image_turn": true,
+    "names": [],
+    "texts": [
+     "It would be a personal pronoun, of the second person singular, masculine gender, and nominative case, signifying thou.",
+     "It would be a personal pronoun, signifying a person, in the first person singular, I.",
+     "It would be a personal pronoun, of the second person singular, and masculine gender, signifying thou, and nominative to the verb be.",
+     "It would be a personal pronoun, of the second person singular, masculine gender, and nominative case.",
+     "It would be a personal pronoun, of the second person singular, masculine gender, and nominative case.",
+     "It would be a person afflicted with an eruption of the skin.",
+     "It would be a personal pronoun, of the masculine gender, singular number, and third person, to denote the speaker.",
+     "It would be a person having a personal existence.",
+     "It would be a personification.",
+     "It would be a personal estate.",
+     "It would be a person of the masculine gender, singular number, and nominative case.",
+     "It would be a personification.",
+     "It would be a person having a fair complexion, light hair, and blue eyes.",
+     "It would be a personal pronoun, because it would denote a person.",
+     "It would be a personal pronoun, of the second person singular, masculine gender, and nominative case, signifying thou.",
+     "It would be a personal pronoun, of the second person singular, masculine gender, and nominative case, signifying thou.",
+     "It would be a personal pronoun, of the second person singular, masculine gender, and nominative case, signifying thou.",
+     "It would be a personal pronoun.",
+     "It would be a personal pronoun, of the second person singular, masculine gender, and nominative case, signifying thou.",
+     "It would be a person born in wedlock.",
+     "It would be a personal pronoun, because it would stand for a person, and would be a personal name.",
+     "It would be a personification.",
+     "It would be a person afflicted with a cutaneous disease.",
+     "It would be a personal pronoun, of the masculine gender, singular number, and in the nominative case to the verb pick.",
+     "It would be a person afflicted with a chronic cutaneous disease."
+    ],
+    "image_prompts": [
+     "Thou art a lively, little, active being, with a quick eye, and a nimble tongue. Thou canst run, and leap, and talk; and thou art, from morning to night, in motion.",
+     "I am a little man, five feet high, with black hair, and black eyes. I walk uprightly, and am readily distinguished in a crowd. I speak in short sentences, and am easily understood. I am quick in resolution, and nimble in execution. In matters of religion, I believe in God, the Maker of heaven and earth; and I am content to be governed by his laws only. In politics, I am a friend to liberty, but an enemy to licentiousness. Finally, in times of public tranquility, I mind my own business; in seasons of public commotion, I take part with the state.",
+     "Thou art.",
+     "Thou art.",
+     "Thou art he.",
+     "He is represented as an eruption of the skin, consisting of small distinct pimples, of a red colour, in clusters, chiefly upon the face, neck, and breast, but spreading over the greater part of the body.",
+     "See me standing here, speaking to you.",
+     "Draw the figure of a man standing erect.",
+     "Images are prompt for poets, and other men of warm imaginations.",
+     "See",
+     "An image of a man, standing erect upon both legs, with his arms hanging down, and his hands closed; his face turned towards the front, and his head covered with a hat.",
+     "An image or personification is an idea represented under the resemblance of a living being.",
+     "Let the fursona be a tall, fair young man, with light hair and blue eyes.",
+     "Behold, in the mirror of imagination, a handsome youth, in the bloom of life, surveying himself with complacency.",
+     "Thou art like an image of youth and health. Thy flesh is firm, and thy features are fair. Life lies before thee, like a pleasant road, and happiness seems to wait at the end of it.",
+     "Thou art an active, industrious boy; diligent in learning, and honest in dealing.",
+     "Thou art an image of thyself.",
+     "See",
+     "Thou art like a little busy bee, Which hummeth merrily; And thou hast got a little cell, Wherein to dwell.",
+     "I see a figure in the glass, bearing a general resemblance to yourself, but distinguished from you by the immaturity of its features, and the softness of its skin.",
+     "He is a short, fat man, with a broad face and a little round belly; he has a little short neck, and a small round head; his eyes are small and gray, and his hair is reddish; he wears a little round hat, and a short cloak.",
+     "Behold an image, rising from the great deep! See, how it shakes the drops from its plumes, and shakes itself into form, and stands stately on the waves! Mark, how it turns towards the shore, and spreads its wings to the rising sun! Mark, again, how it walks upwards, on the beach, and becomes a living thing!",
+     "He is represented as a little boy, sitting on a bank, and scratching himself.",
+     "He picks a flower.",
+     "He is represented standing on the deck of a ship, with his hands clasped behind his back, and his head bent forwards, so that his chin rests upon his breast. His complexion is dark, and his countenance expresses great dejection. He wears a loose shirt, and a pair of drawers; and his feet are naked."
+    ]
+   }
+  }
+ }
+}
